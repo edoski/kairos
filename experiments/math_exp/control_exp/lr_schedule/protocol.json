@@ -1,0 +1,19 @@
+{
+  "seeds": [2026, 2027],
+  "primary": "2026, adaptive minus fixed at epoch 100, integer base fee of chosen block, wei/gas. 2027 is sensitivity only.",
+  "checkpoints": [18, 30, 50, 100],
+  "train": [23936094, 25118158],
+  "guide": [25118359, 25168396],
+  "selection": [25168597, 25268763],
+  "replay": [25268964, 25590029],
+  "purge": 200,
+  "bounds": "Inclusive closed parents. Context h-19..h, labels h+1..h+4, costs h+1..h+5. Ethereum paper Corpus only, ending July 2026.",
+  "encoder": "Exact CRPS of empirical donor mixture, averaged equally over four marginal horizons and all guide origins. Softmax on 64 prototypes, uniform within each training group. Epoch 18 initial best.",
+  "scheduler": {"initial": 0.001, "min_delta": 0.00001, "patience": 5, "factor": 0.5, "floor": 0.00001},
+  "update": "Improvement if score <= best - min_delta, reset count and update best. At exactly five failures reset count and lower next epoch LR, keeping best. No early stop.",
+  "training": "epoch_history full activity CPU torch 2.7.1, two threads, restore complete e018 per seed, 578 batches per pass including remainder. Fixed reuses verified original trajectory. Refit 64x4 kernel per distinct checkpoint using training parents only.",
+  "policy": "Five opportunities, tip zero, certain inclusion, send on ties and at last opportunity. Published KAIROS rolling actions frozen.",
+  "select": "Independently within each seed and plan, smallest sum of integer fees on selection, earliest epoch if tied. Also transfer 2026 choices to 2027. Lock prior to retrospective replay.",
+  "inference": "5000 paired circular 3 UTC-day block bootstrap replicates, seed 2026, weighted by origin count, pointwise 95% percentile intervals. Diagnostics by training price quartile, margin within 0.2%, expensive changes by absolute paired cost.",
+  "interpretation": "Research experiment only. Historical June-July replay is retrospective, never confirmation."
+}

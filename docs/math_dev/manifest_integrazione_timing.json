@@ -1,0 +1,8 @@
+{
+  "historical_manifest_sha256": "e16219b781ef3a13b29fbc958fe79c5ebfb7a99a4e88a9d5d576c91e3532d6fc",
+  "integration_sha256": {
+    "experiments/math_exp/control_exp/timing_confirmation/confirm.sh": "d57b4dc56ea1bebb7872cb9196bde01247a396d70695b1922b663e0ab36d1e63",
+    "experiments/math_exp/control_exp/timing_confirmation/prospective/confirm.py": "1fd9fa699eb2acd6b0a05626c3633ba2302aaad4b59e0b1e95894e8b43f7bdde",
+    "experiments/math_exp/control_exp/timing_confirmation/prospective/corpus.py": "72f839d733072fc5024f82dfabddc4e4f62c29ca2ea1ebdc005e5122e46ea75e"
+  }
+}

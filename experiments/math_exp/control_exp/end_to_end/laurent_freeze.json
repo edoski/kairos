@@ -1,0 +1,25 @@
+{
+  "status": "verified after synthetic and validation pilot, before reading LBF test results",
+  "method": "immediate persistent fixed tip, post-EIP-1559 adaptation",
+  "seed": 20261211,
+  "n_donors": 100,
+  "donors": "5-block windows closing at or before h, starts h-104..h-5",
+  "match": "fresh type-2, gas 21000, automated fee cap",
+  "tip_ceiling_wei": 4580902140,
+  "fallback": "bid ceiling on infeasible alpha",
+  "alpha": [
+    0.8,
+    0.9,
+    0.95,
+    0.99
+  ],
+  "validation": "2026-07-19 from parent 25568240",
+  "test": [
+    "2026-07-20",
+    "2026-07-21"
+  ],
+  "sources": {
+    "laurent.py": "2a9645d33b6f39f3f0d729a14335a22ddae88c2ee696ebdf0869bebaf6c510f5",
+    "laurent_queue.cpp": "4bec2d6110cb3e657f9d85439871dcb504a9023e32a9f1b439696def191a8aa6"
+  }
+}

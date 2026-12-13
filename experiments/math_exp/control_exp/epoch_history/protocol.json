@@ -1,0 +1,20 @@
+{
+  "objective": "Minimum sum of integer chosen base fees over identical chronological validation parents. All comparisons use cost in wei/gas, candidate minus reference.",
+  "primary_seed": 2026,
+  "sensitivity_seed_full_only": 2027,
+  "prototype_seed": 2026,
+  "architectures": ["mlp", "activity"],
+  "full_epochs": [18, 30, 50, 100, 200],
+  "window_budgets": ["18 epochs", "10404 updates"],
+  "short_window_days": [30, 90],
+  "optimizer": "Unscheduled AdamW, lr=0.001, weight_decay=0.0001, batch=2048, same trajectory per (architecture, window, network seed).",
+  "kernel": "Four initial price quartiles, 64 x 4 forecast bins and 32 fullness marks. Re-estimate signals, partition, representative headers and joint transition law on this checkpoint's own training parents.",
+  "policy": "Five opportunities. Certain inclusion, zero priority fee, known child fee, send on ties, send on last opportunity.",
+  "validation": [25118359, 25268763],
+  "historical_replay": [25268964, 25590029],
+  "selection": "Minimize validation cost at seed 2026 across both architectures, full checkpoints and both short-window budgets. For exact ties use lexical checkpoint path. Also report full-history winner per architecture at 2026. Never choose a seed. Lock candidate weights and validation results before scoring any new model on the historical replay.",
+  "inference": "Conditional on fitted weights. Paired circular blocks of 3 UTC days, 5000 replicates, seed 2026. Intervals are pointwise, exploratory, without selection or multiplicity correction.",
+  "data_scope": "Existing Ethereum paper corpus e7b17cfb-320d-4e6c-93c1-06dbc24f312d only. August-November 2026 and 1 January-14 February 2027 excluded.",
+  "forecast": "Exact discrete CRPS and RMSE of marked kernel by horizon. Raw encoder donor-mean RMSE as diagnostic.",
+  "diagnostics": "Compare the ordinal quantile cell, stop/wait margin, first decision and chosen block with the same trajectory at epoch 18. Attribute paired net cost to cheaper and dearer changes. Separately compare the archived 32x4 and 64x4 resolutions at identical full MLP weights."
+}

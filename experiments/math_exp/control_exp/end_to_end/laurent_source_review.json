@@ -1,0 +1,46 @@
+{
+  "original_sources": {
+    "laurent.py": "2a9645d33b6f39f3f0d729a14335a22ddae88c2ee696ebdf0869bebaf6c510f5",
+    "laurent_queue.cpp": "4bec2d6110cb3e657f9d85439871dcb504a9023e32a9f1b439696def191a8aa6"
+  },
+  "reviewed_sources": {
+    "laurent.py": "2b85126e495bdddb77c470b1de6490a92ee4eaadc0056a72c36337770633de22",
+    "laurent_queue.cpp": "4bec2d6110cb3e657f9d85439871dcb504a9023e32a9f1b439696def191a8aa6"
+  },
+  "freeze_sha256": "9ca86ca22febad42c3eede162822918eadcd0bb88227af08f584013e2d19da83",
+  "freeze_utc": "2026-12-11T13:15:27.885553+00:00",
+  "verified_utc": "2026-12-11T13:24:06.516994+00:00",
+  "verification": "Cold CLI replay from three original ZIP archives and frozen common cohort. Exact dataframe comparisons against original results for every daily quote and calibration outcome; exact bytes for text outputs. Both sources retained in original_source.",
+  "validation_origins": 1956,
+  "test_origins": 13141,
+  "alpha_count": 4,
+  "rows": 60388,
+  "compared_files": {
+    "actions_2026-07-19.parquet": "f2c4ab2cb6a20478ea6c84b1186ab9ebafb2c0391114e120789732c82893cdda",
+    "actions_2026-07-20.parquet": "fb4a88d9111d7b5baecabd4e3f8b64e0b998626f76e821075edf1e1b8c33f91f",
+    "actions_2026-07-21.parquet": "15e7e491d3016c6a2823c4cc825ad4fcaed6e24ed60c0e99982326a3a52dc733",
+    "actions_pilot.parquet": "02db47d04800358b1c424ecb1cd8983cc592477508ee437875a10805ea8a375f",
+    "calibration_2026-07-19.parquet": "444495cc11b98fde442d0d09f50740bd012d1bbb627cff50b9ca08a428b4bed6",
+    "calibration_2026-07-20.parquet": "b84afaafc9a12045645a44f2205e00d1d00805abcae02a1c49dfe8840c27c049",
+    "calibration_2026-07-21.parquet": "a024c4cd6e3b5b46d5aa922a3540f5b146c3313d61b9d546235c45e58abd3c87",
+    "calibration_pilot.parquet": "9b538ccd2a6ddf45a2d6adffd9cc9377a32507cdbc5bd2f9432265eaf57b3cd8",
+    "convergence_2026-07-19.csv": "9efc8fa7db9bb50ec4f3db097ca2035a7ba3ce682eef725d55275746c9e2fa5c",
+    "convergence_2026-07-20.csv": "e3109398d230cbc2d8a3003b40676e4a4a082bc08c3aa2933f64278bedf88c56",
+    "convergence_2026-07-21.csv": "26aceba083fc606fc9d723736e32cd88bf5a30856f583c67cb9f68c1cb5808ce",
+    "convergence_pilot.csv": "aecf344458e47dfbaa320d01461338e9a1df6c86dd88b7135ed44d0bb44c5c18",
+    "historical_synthetic.json": "06f7e7ac7646466612fa582e23a21a79548bdfa4fe2a58472acfc6d9e14c9da6",
+    "validation_capacity_sensitivity.parquet": "cdfa176759235a82d7c38adbd69b89dc9b4786f13345887a94ff6d04d91b426e",
+    "validation_queue_audit.csv": "07e3b3aec4cadfef3135b75eb61943fc30583e10a0c13a2f3b09e5c3d49b2512"
+  },
+  "cold_cli": "all documented commands completed on isolated output tree sharing only cohort and raw inputs",
+  "aggregate_byte_identical": {
+    "laurent_actions.parquet": "d9ff4e9a1a106524f79ab3787656b80d590ef760e23d813a9825cb46139fb524",
+    "laurent/quoted.csv": "2a31cfc1bf7b495d2a0019e02b4f517555c5a3f644ca475f2cff87e178159f96",
+    "laurent/observed_calibration.csv": "c9cf4a9a713759ce00203f586fb3837ddb0bb0dc1fda2087ad1c9d19cc4f47e8",
+    "laurent/convergence_summary.csv": "0b2ff01c4786cc7c073f1d46d64da728e5283b90143e6c72d19a0a6f0e25575c",
+    "laurent/observed_at_quote.csv": "0f674af8dcf8f66381663ab4f595e2f151e3695c9d18f696dddbda4eee26617d",
+    "laurent/matched_bootstrap.csv": "5b67d5458bd1140438dd488b036fa1df3d0e9861fa7512123dda6e62bcbc6871",
+    "laurent/freeze.json": "9ca86ca22febad42c3eede162822918eadcd0bb88227af08f584013e2d19da83",
+    "laurent/observed_at_quote.png": "30c11ea300d4649577a107cf26d5149102e4f99827d0fb247fcd93ef2d9bb4b2"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "out": "outputs/control_exp/joint_economic",
+  "seeds": [43, 44],
+  "days": [3, 7, 13],
+  "levels": {
+    "M4": 4580902140.59545,
+    "M3": 3459096960.2740116,
+    "M5": 5702707320.916889,
+    "upper": 2242187500,
+    "lower": 2241210938,
+    "two": 2000000000,
+    "low": 750000000,
+    "near": 242904663
+  },
+  "split": {"train": ["2026-07-06", "2026-07-18"], "validation_end_exclusive": "2026-07-20T06:00:00Z", "test_last_day": "2026-07-21", "counts": [85447, 1188, 11928]},
+  "steps": 288, "batch": 320, "validate_every": 72,
+  "lr": 0.012, "encoder_lr": 0.00015,
+  "kernel_steps": 128, "kernel_lr": 0.02,
+  "temperature": [1.0, 0.35],
+  "inclusion_tolerance": 0.001, "wait_tolerance": 0.25,
+  "bootstrap": {"seed": 20261212, "replicates": 5000, "hours": 3},
+  "tolerance_wei": 0.01
+}

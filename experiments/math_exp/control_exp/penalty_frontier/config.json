@@ -1,0 +1,16 @@
+{
+  "branch": "math-dev-modular-bellman",
+  "historical_manifest_sha256": "d8c358800fadd32f44a6c95350ee27a38ef809f138a3ad39d70a40cc296e3ad8",
+  "version_metrics_sha256": "226f3bc27592309247ee8f1a555c74a3dab5abb96b883175910c81845f51fe29",
+  "cohort_utc": {"2026-07-20": 6566, "2026-07-21": 6575},
+  "transfer": "Type 2, 21000 gas, cap non vincolante, 5 figli, cutoff parent chiuso + 1 s",
+  "controller": "MLP base sequenziale 64×4 congelata, priority_log, persistenza, choose_paths originale",
+  "evaluator": "history, età conservata, primo invio immediato. instant e delay_1 sulle medesime azioni",
+  "M_unit": "gwei/gas, terminale per entrambe le cause di fallimento",
+  "menu": "M4 fisso, 22 tip intere in wei/gas. Rolling P50 gas-weighted e rampe fissati a M4. Riproduzione separata con menu originali M3/M4/M5",
+  "grid_gwei": [2.5, 2, 1.5, 1, 0.75, 0.5, 0.25, 0.125, 0.05],
+  "inclusion_tolerance_pp": 0.1,
+  "wait_tolerance_blocks": 0.25,
+  "money": "gwei/gas senza penalità. Per incluso si divide per la massa attesa di prime inclusioni, per origine si divide per N. NA se denominatore nullo",
+  "deltas": "policy meno confronto. Percentuale relativa al confronto. Inclusione in punti percentuali, attesa in blocchi dal cutoff iniziale"
+}

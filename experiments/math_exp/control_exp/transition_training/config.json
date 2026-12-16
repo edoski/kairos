@@ -1,0 +1,23 @@
+{
+  "frozen_inputs": {
+    "outputs/control_exp/full_control/manifest.json": "d8c358800fadd32f44a6c95350ee27a38ef809f138a3ad39d70a40cc296e3ad8",
+    "outputs/control_exp/e2e_validation/histories/manifest.json": "fab5c61083670be3a14e56156207bd2eacbdacf85c97d699f637fad039bb05df",
+    "outputs/control_exp/mempool_pilot/2026-07-19/phase7_1/transitions.csv": "cb2f109ef6861026c8ad373e95ce945361ad6b7dd819867b5efa3c30c58e3019"
+  },
+  "split": {
+    "train": [[25568259, 25569458]],
+    "validation": [[25569483, 25570195]],
+    "test": [[25570799, 25577364], [25577966, 25584540]]
+  },
+  "model": "activity epoch 18, K=5, 64x4, sigma=4, priority_log, cap ampio, correzione al solo parent osservato. log odds gas >= target + 2 tanh(p64 @ theta). theta iniziale zero",
+  "seeds": [20261215, 43, 2026],
+  "temperature_wei": 1500000,
+  "batch": 128,
+  "epochs": 12,
+  "patience": 3,
+  "lr": 0.035,
+  "selection": "Minimo J history hard su validation fra epoche 1..12, primo ex aequo. Adam, primo batch accorciato con seed per epoca, ordine cronologico. Primo seed primario, altri solo repliche.",
+  "loss": "BCE evento osservato gas >= target su 5 cutoff oppure costo soft history su 5 cutoff. Stesso history con eta conservata e rialzo immediato. Terminale M4.",
+  "ablation": "Solo dopo selezione. Mercato economic seed primario. Logit offset intercetta, x e log B_next. L2 medio 0.05. Gate: Brier migliore di log e intercetta e bias assoluto non peggiore di log in entrambe le meta validation, fee incluso inferiore con servizio comparabile su validation. Nessun tuning sul test.",
+  "evaluation": "History instant e delay_1, 5000 bootstrap UTC 3h appaiati. Delta assoluti H5 <=0.10 pp e attesa <=0.25 blocchi. Verificare anche giorni e supporto. Confronto retrospettivo."
+}
